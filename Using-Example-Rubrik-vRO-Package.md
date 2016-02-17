@@ -38,7 +38,7 @@ Verify target hostname should be set to "No"
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/add-rest-host-3a.jpg)
 
-We now have a REST host in vRO that we can start creating REST operations on.  To start, let’s run the workflow “Add a REST operation” so we can authenticate against Rubrik
+We now have a REST host in vRO that we can start creating REST operations with.  To start, let’s run the workflow “Add a REST operation” so we can authenticate against Rubrik
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/add-rest-operation.jpg)
 
