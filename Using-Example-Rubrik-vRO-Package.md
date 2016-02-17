@@ -18,7 +18,7 @@ Set the appropriate values for userId and password and “save and close”
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/set-username-password.jpg)
  
-Now that we have our credentials setup for authentication, we need to add Rubrik as a REST host.  Navigate to Workflows and Run the workflow to “Add a REST host”
+Now that we have our credentials setup for authentication, we need to add Rubrik as a REST host in this vRO instance.  Navigate to Workflows and Run the workflow to “Add a REST host”
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/add-rest-host.jpg)
  
