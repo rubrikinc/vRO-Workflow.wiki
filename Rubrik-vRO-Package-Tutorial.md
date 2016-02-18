@@ -1,4 +1,4 @@
-Switch to Design mode and import the Rubrik vRO package which can be found here: https://github.com/rubrikinc/vRO-Workflow/releases
+Switch to Design mode and import the Rubrik vRO package which can be found here: https://github.com/rubrikinc/vRO-Workflow/blob/master/com.rubrik.library.rest.package
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/import-package.jpg)
  
