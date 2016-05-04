@@ -1,4 +1,5 @@
-1. Download and import the Rubrik vRO package into your instance of vRO
+1. Download and import the Rubrik vRO package into your instance of vRO 
+https://github.com/rubrikinc/vRO-Workflow/releases 
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-1.png)
 
