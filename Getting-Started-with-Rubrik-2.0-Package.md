@@ -1,29 +1,29 @@
-1. Download and import the Rubrik vRO package into your instance of vRO 
+Step 1. Download and import the Rubrik vRO package into your instance of vRO 
 https://github.com/rubrikinc/vRO-Workflow/releases 
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-1.png)
 
-2. Edit the "Rubrik" Configuration item
+Step 2. Edit the "Rubrik" Configuration item
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-2.png)
 
-3. Set the values for "userId" and "Password" to the credentials vRO will use to authenticate to your Rubrik cluster
+Step 3. Set the values for "userId" and "Password" to the credentials vRO will use to authenticate to your Rubrik cluster
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-3.png)
 
-4. Next we will add Rubrik as a REST target in vRO.  Run the "Rubrik Add Cluster Instance" workflow that comes in the Rubrik vRO 2.0 package
+Step 4. Next we will add Rubrik as a REST target in vRO.  Run the "Rubrik Add Cluster Instance" workflow that comes in the Rubrik vRO 2.0 package
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-4.png)
 
-5. Give the REST host a friendly name and enter the HTTPS URL used to connect to the rubrik cluster.  If required, setup proxy settings and submit the workflow
+Step 5. Give the REST host a friendly name and enter the HTTPS URL used to connect to the rubrik cluster.  If required, setup proxy settings and submit the workflow
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-5.png)
 
-6. Now go back to the "Rubrik" configuration item and click to set the value for "rubrikHost" 
+Step 6. Now go back to the "Rubrik" configuration item and click to set the value for "rubrikHost" 
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-6.png)
 
-7. Select the host we added in the previous step
+Step 7. Select the host we added in the previous step
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-7.png)
 
