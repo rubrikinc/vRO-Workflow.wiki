@@ -27,6 +27,6 @@ https://github.com/rubrikinc/vRO-Workflow/releases
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-7.png)
 
-Now you should be setup to run all of the workflows provided in the Rubrik vRO 2.0 Package.  To verify it's working you can run the "Rubrik Get Authentication Token" workflow.  This workflow should successfully complete and output an authentication token to the logs.  This workflow is used by every workflow in the rest of the package since all the other REST calls require authentication before they can be executed.
+Now you should be set to run all of the workflows provided in the Rubrik vRO 2.0 Package.  To verify it's working you can run the "Rubrik Get Authentication Token" workflow.  This workflow should successfully complete and output an authentication token to the logs.  This workflow is used by every workflow in the rest of the package since all the other REST calls require authentication before they can be executed.
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-8.png)
