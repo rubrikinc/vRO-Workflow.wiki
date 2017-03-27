@@ -21,7 +21,7 @@ Step 5. Give the REST host a friendly name and enter the HTTPS URL used to conne
 
 Step 6. Now go back to the "Rubrik" configuration item and click to set the value for "rubrikHost" 
 
-![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-6.png)
+![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-6.1.png)
 
 Step 7. Select the host we added in the previous step
 
