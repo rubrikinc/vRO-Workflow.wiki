@@ -7,9 +7,9 @@ Step 2. Edit the "Rubrik" Configuration item
 
 ![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-2.png)
 
-Step 3. Set the values for "userId" and "Password" to the credentials vRO will use to authenticate to your Rubrik cluster
+Step 3. Set the values for "username" and "password" to the credentials vRO will use to authenticate to your Rubrik cluster.  A "query_limit" of 9999 should be adequate for most environments.  You also need to configure the "api_url" to correspond with the version of the Rubrik API.  As of Rubrik 3.0 and 3.1 the API version is v1 and the "api_url" should be set to "api/v1/".  Leave the "rubrikHost" value empty for now
 
-![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-3.png)
+![](https://github.com/rubrikinc/vRO-Workflow/blob/images/GS-3.1.png)
 
 Step 4. Next we will add Rubrik as a REST target in vRO.  Run the "Rubrik Add Cluster Instance" workflow that comes in the Rubrik vRO 2.0 package
 
